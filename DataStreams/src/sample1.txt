@@ -1,0 +1,5 @@
+Java is fun.
+Streams make processing easier.
+I like coding in Java.
+Lambda expressions are cool.
+Files.lines helps read files.

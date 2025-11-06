@@ -1,0 +1,5 @@
+I went to the library yesterday.
+My friend loves reading books.
+We are learning about file streams in Java.
+Stream filtering is useful.
+Reading improves focus and memory.
